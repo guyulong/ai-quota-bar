@@ -1,0 +1,4 @@
+{
+  "codex_db": "~/.codex/state_5.sqlite",
+  "refresh_interval": 300
+}
